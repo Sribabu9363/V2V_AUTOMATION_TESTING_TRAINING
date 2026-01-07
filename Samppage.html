@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Welcome Page</title>
+        <style>
+            body{
+                background-color: pink;
+                font-family: arial;
+            }
+            h2{
+                color: rgb(32, 5, 95);
+                text-align: center;
+                font-size: 40px;
+            }
+            .nav{
+                background-color: orange;
+                overflow: hidden;
+            }
+            .nav a{
+                color: white;
+                text-align: center;
+                padding: 14px 16px;
+                text-decoration: none;
+            }
+            .nav a:hover{
+                background-color: green;
+                color: black;
+            }
+            .main{
+                background-color: #e3f2fd;
+                padding: 20px;
+                margin: 20px;
+            }
+            .main h2{
+                text-align: left;
+                color: rgb(83, 26, 4);
+                font-family: arial;
+            }
+            .main p{
+                color: #ed5252;
+                text-align: left;
+                font-family: arial;
+            }
+            .video-player{
+                width: 470px;
+                border: 1px solid black;
+                margin-top: 20px;
+                border-radius: 10px;
+            }
+            .audio-player{
+                width: 300px;
+                margin-top: 20px;
+            }
+            footer{
+                position: fixed;
+                bottom: 0;
+                left: 0;
+                background-color: #ed5252;
+                color: white;
+                text-align: center;
+                padding: 3px;
+                width: 100%;
+            }
+        </style>
+    </head>
+    <body>
+        <h2>Welcome to home page!!</h2>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Services</a>
+            <a href="#">Contact us</a>
+        </nav>
+        
+        <section class="main">
+                <h2>We are Testing team!</h2>
+                <p>This is HTML5 layout page</p>
+        </section>
+
+        <video width="320" height="240" controls class="video-player">
+            <source src="C:\Users\srivenka\Downloads\sample-5.mp4" type="video/mp4">
+        </video><br>
+
+        <audio controls class="audio-player">
+            <source src="C:\Users\srivenka\Downloads\sample-file-4.mp3" type="audio/mpeg">
+        </audio><br><br>
+
+        <footer>
+            <p>&copy; 2026 My website</p>
+        </footer>
+
+    </body>
+</html>

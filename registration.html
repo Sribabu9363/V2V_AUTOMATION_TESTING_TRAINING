@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Registration Form</title>
+        <style>
+            body{
+                font-family: arial;
+                background-color: violet;
+            }
+            h2{
+                color: green;
+                text-align: center;
+                font-size: 40px;
+            }
+            .reg-form{
+                width: 400px;
+                margin: 50px auto;
+                background: white;
+                padding: 20px;
+                border-radius: 10px;
+                box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            }
+            input, textarea{
+                width: 95%;
+                padding: 10px;
+                margin: 8px 0;
+                border: 1px solid pink;
+                border-radius: 5px;
+            }
+            .gender{
+                margin-bottom: 15px;
+                text-align: left;
+            }
+            .gender input{
+                width: auto;
+                margin-right: 5px;
+            }
+            button{
+                background-color: aquamarine;
+                color: rgb(158, 24, 24);
+                padding: 10px 180px;
+                border: none;
+                border-radius: 10px;
+                cursor: pointer;
+            }
+            button:hover{
+                background-color: aquamarine;
+            }
+        </style>
+        <body>
+            <div class="reg-form">
+                <h2>Registration form</h2>
+                First name:
+                <input type="text" placeholder="enter first name" required>
+                Last name:
+                <input type="text" placeholder="enter last name" required>
+                Date of Birth:
+                <input type="date" name="date">
+                Email id:
+                <input type="email" name="mail">
+                Mobile no:
+                <input type="number" name="phone number">
+                Gender:
+                <div class="gender">
+                <input type="radio" name="gender">Male
+                <input type="radio" name="gender">Female
+                </div>
+                Address:
+                <textarea rows="4" placeholder="Home address"></textarea>
+                City:
+                <input type="text" name="enter your city name">
+                <a href="Samppage.html">
+                <button type="submit">Submit</button>
+                </a>
+
+            </div>
+            
+        </body>
+    </head>
+</html>
