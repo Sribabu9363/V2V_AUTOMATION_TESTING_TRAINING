@@ -1,0 +1,7 @@
+// const calculation = Math.max(10,76,32,56)
+//const calculation = Math.min(10,76,32,56)
+//const calculation = Math.ceil(76,32,)
+ const calculation = Math.floor(32,56)
+// const calculation = Math.random(10,56)
+// const calculation = Math.round(10,56,32)
+document.write(calculation)
